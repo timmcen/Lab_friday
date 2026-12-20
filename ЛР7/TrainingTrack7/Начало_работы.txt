@@ -1,0 +1,14 @@
+Учебная трасса. Лабораторная работа № 7
+
+Откройте папку TrainingTrack7 через Unity Hub редактором Unity 6.3 LTS.
+Проверьте Input System 1.20.1 и режим Input System Package в Player Settings.
+В Project откройте Scenes, затем Menu и нажмите Play.
+В стартовом проекте переход сначала выдаёт подсказку. До реализации загрузчика открывайте Track01 напрямую.
+Track01, Track02 и ForceDemo являются отдельными сценами. Track02 открывается для прохождения после завершения Track01.
+ForceDemo является небольшим готовым примером, а не решением основной работы.
+Меню «Практикум / ЛР 7» содержит открытые проверки правил и устройства сцены.
+Проверки правил используют только ключи SSRIP7.Checks и не стирают игровой прогресс.
+Для сброса своего учебного прогресса используется подтверждение в меню приложения.
+Передавайте Assets, Packages и ProjectSettings целиком. Временная Library не требуется.
+
+Семь мест TODO: ReadMoveInput, ApplyMovement, OnCollisionEnter, OnTriggerEnter у Pickup, TryFinish, RecordCompletion и LoadRoutine.
