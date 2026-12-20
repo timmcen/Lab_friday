@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+ xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+ xmlns:core="clr-namespace:Feedback.Core;assembly=Feedback.Core"
+ x:Class="Feedback.Maui.MainPage" x:DataType="core:FeedbackViewModel" Title="Отзывы о заездах">
+ <Grid Padding="16" RowSpacing="8" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,*,Auto,Auto,Auto">
+  <Label Text="Отзыв о тренировочном заезде"/>
+  <Editor Grid.Row="1" Text="{Binding InputText}" HeightRequest="70" IsEnabled="{Binding CanEdit}"/>
+  <Grid Grid.Row="2" ColumnSpacing="8" ColumnDefinitions="170,Auto,Auto,Auto,*">
+   <Picker ItemsSource="{Binding Engines}" SelectedItem="{Binding EngineName, Mode=TwoWay}" IsEnabled="{Binding CanEdit}"/>
+   <Button Grid.Column="1" Text="Анализировать" Command="{Binding AnalyzeCommand}"/>
+   <Button Grid.Column="2" Text="24 примера" Command="{Binding BatchCommand}"/>
+   <Button Grid.Column="3" Text="Отмена" Command="{Binding CancelCommand}"/>
+   <HorizontalStackLayout Grid.Column="4"><CheckBox IsChecked="{Binding ObservationMode}" IsEnabled="{Binding CanEdit}"/><Label Text="Наблюдение: 100 мс" VerticalOptions="Center"/></HorizontalStackLayout>
+  </Grid>
+  <Grid Grid.Row="3" ColumnDefinitions="*,Auto"><ProgressBar Progress="{Binding ProgressFraction}"/><ActivityIndicator Grid.Column="1" IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}"/></Grid>
+  <Label Grid.Row="4" Text="{Binding Result}"/>
+  <Label Grid.Row="5" Text="{Binding DebugText}" FontSize="13"/>
+  <CollectionView Grid.Row="6" ItemsSource="{Binding History}" SelectionMode="None">
+   <CollectionView.ItemTemplate><DataTemplate x:DataType="core:PredictionRecord"><VerticalStackLayout Padding="4,6"><Label Text="{Binding Text}"/><Label Text="{Binding Summary}" FontSize="13"/></VerticalStackLayout></DataTemplate></CollectionView.ItemTemplate>
+  </CollectionView>
+  <HorizontalStackLayout Grid.Row="7" Spacing="8">
+   <Button Text="Сохранить историю" Command="{Binding SaveCommand}"/>
+   <Button Text="Загрузить историю" Command="{Binding LoadCommand}"/>
+   <Button Text="Проверить отклик" Command="{Binding PingCommand}"/>
+   <Label Text="{Binding PingText}" VerticalOptions="Center"/>
+  </HorizontalStackLayout>
+  <HorizontalStackLayout Grid.Row="8" Spacing="16"><Label Text="{Binding CountText}"/><Label Text="{Binding SaveState}"/></HorizontalStackLayout>
+  <Label Grid.Row="9" Text="{Binding Status}"/>
+ </Grid>
+</ContentPage>

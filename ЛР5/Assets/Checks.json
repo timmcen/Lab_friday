@@ -1,0 +1,146 @@
+[
+  {
+    "Text": "Управление понятное, машина послушная.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7676966786384583,
+    "NativeOnnxProbability": 0.767696738243103
+  },
+  {
+    "Text": "Управление непонятное, машина непослушная.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.23230324685573578,
+    "NativeOnnxProbability": 0.23230326175689697
+  },
+  {
+    "Text": "Камера удобная, ехать приятно.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7938347458839417,
+    "NativeOnnxProbability": 0.7938346862792969
+  },
+  {
+    "Text": "Камера неудобная, ехать неприятно.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.20616528391838074,
+    "NativeOnnxProbability": 0.20616531372070312
+  },
+  {
+    "Text": "Тормоза работают надежно, движение плавное.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7938347458839417,
+    "NativeOnnxProbability": 0.7938346862792969
+  },
+  {
+    "Text": "Тормоза работают ненадежно, движение дерганое.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.20616528391838074,
+    "NativeOnnxProbability": 0.20616531372070312
+  },
+  {
+    "Text": "Трасса интересная и гонка понравилась.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7938347458839417,
+    "NativeOnnxProbability": 0.7938346862792969
+  },
+  {
+    "Text": "Трасса скучная и гонка разочаровала.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.20616528391838074,
+    "NativeOnnxProbability": 0.20616531372070312
+  },
+  {
+    "Text": "Отличное управление, руль работает точно.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7676966786384583,
+    "NativeOnnxProbability": 0.767696738243103
+  },
+  {
+    "Text": "Ужасное управление, руль работает неточно.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.23230324685573578,
+    "NativeOnnxProbability": 0.23230326175689697
+  },
+  {
+    "Text": "Настройка понятная, играть комфортно.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7938347458839417,
+    "NativeOnnxProbability": 0.7938346862792969
+  },
+  {
+    "Text": "Настройка непонятная, играть некомфортно.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.20616528391838074,
+    "NativeOnnxProbability": 0.20616531372070312
+  },
+  {
+    "Text": "Хороший результат, полезная тренировка.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.6274406313896179,
+    "NativeOnnxProbability": 0.6274405717849731
+  },
+  {
+    "Text": "Плохой результат, бесполезная тренировка.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.37255939841270447,
+    "NativeOnnxProbability": 0.37255939841270447
+  },
+  {
+    "Text": "Интерфейс удобный, все работает стабильно.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7676966786384583,
+    "NativeOnnxProbability": 0.767696738243103
+  },
+  {
+    "Text": "Интерфейс неудобный, все работает нестабильно.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.23230324685573578,
+    "NativeOnnxProbability": 0.23230326175689697
+  },
+  {
+    "Text": "Отклик быстрый. Заезд прошел отлично.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7676966786384583,
+    "NativeOnnxProbability": 0.767696738243103
+  },
+  {
+    "Text": "Отклик медленный. Заезд прошел ужасно.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.23230324685573578,
+    "NativeOnnxProbability": 0.23230326175689697
+  },
+  {
+    "Text": "Машина хорошо держит трассу, движение плавное.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7938347458839417,
+    "NativeOnnxProbability": 0.7938346862792969
+  },
+  {
+    "Text": "Машина плохо держит трассу, движение дерганое.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.20616528391838074,
+    "NativeOnnxProbability": 0.20616531372070312
+  },
+  {
+    "Text": "Гонка понравилась, настройки помогают.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7938347458839417,
+    "NativeOnnxProbability": 0.7938346862792969
+  },
+  {
+    "Text": "Гонка разочаровала, настройки мешают.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.20616528391838074,
+    "NativeOnnxProbability": 0.20616531372070312
+  },
+  {
+    "Text": "Приятно играть, интерфейс простой.",
+    "Expected": "Позитив",
+    "PositiveProbability": 0.7676966786384583,
+    "NativeOnnxProbability": 0.767696738243103
+  },
+  {
+    "Text": "Неприятно играть, интерфейс сложный.",
+    "Expected": "Негатив",
+    "PositiveProbability": 0.23230324685573578,
+    "NativeOnnxProbability": 0.23230326175689697
+  }
+]

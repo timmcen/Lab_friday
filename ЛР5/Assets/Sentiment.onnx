@@ -1,0 +1,17 @@
+SSRIP teaching model1(:
+#
+features
+weightslinear"MatMul
+
+linear
+biasscore"Add
+
+scoreprobability"SigmoidPilotFeedback*ÎOBweightsJ¼¹‘,¿{_r(Ïp??w(*@j(*@j(¹‘,¿…¾}(*@j({_r(Ås*Œl)*@j(¹‘,?ı€`(*@j(¹‘,?ınø(¨|(Ïp¿¹‘,¿Ås*¹‘,?*@j(ü‚(¹‘,¿¹‘,¿¹‘,¿Ïp¿¹‘,¿¹‘,¿¹‘,¿¹‘,¿Ïp¿¹‘,¿Ïp¿Ïp¿ı€`(¹‘,?Ïp?¹‘,?¹‘,¿Ïp¿¹‘,?¹‘,?¹‘,?¹‘,?¹‘,?Ïp?Ås*¹‘,?¹‘,?Ïp?{_r(Ÿ÷({_r(¹‘,¿¹‘,¿ò¥ş(?w(¹‘,¿Ïp¿¹‘,?{_r(¹‘,?Ïp?*@j(…¾}({_r(Ås*¹‘,?Ïp?Ïp?¹‘,¿Ïp¿ü‚(ş8)Ïp?¹‘,?*BbiasJ‹}“*Z
+features
+
+
+Ob
+probability
+
+
+B

@@ -1,0 +1,27 @@
+# .NET / Visual Studio
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+TestResults/
+AppPackages/
+BundleArtifacts/
+
+# Unity (правила для *.csproj / *.sln находятся внутри ЛР6_TrainingTrack/.gitignore)
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# OS
+.DS_Store
+Thumbs.db
